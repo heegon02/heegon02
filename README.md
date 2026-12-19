@@ -11,8 +11,8 @@
 *Java, MySQL, HTML, CSS, JavaScript, Servlet & JSP, Spring, SpringBoot* <br> 
 
 ### 자격증
-- **[정보처리기사](./정처기.jpg)** | *한국산업인력공단* <br>
-- **[COSpro(java)](./cosprojava2.jpg)** | *YBM* <br>
+- **정보처리기사** | *한국산업인력공단* <br>
+- **COSpro(java) 2급** | *YBM* <br>
 - **[SQLD](./SQLD.jpg)** | *한국데이터산업진흥원* <br>
 
 ### 공모전
