@@ -12,7 +12,7 @@
 
 ### 자격증
 - 정보처리기사 | *한국산업인력공단* <br>
-- COSpro(java) 2급 | *YBM* <br>
+- COSpro Java 2급 | *YBM* <br>
 - SQLD | *한국데이터산업진흥원* <br>
 
 ### 공모전
