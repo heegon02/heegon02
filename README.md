@@ -3,10 +3,10 @@
 > **웹 개발**과 **커뮤니케이션**, **기록과 정리**에 강점이 있습니다. <br>
 [✍️blog](https://velog.io/@heegonkim_/posts)
 
-### 이력
+### 학력
+- 학사 | 국립한국교통대학교 컴퓨터소프트웨어학과 <br>
 
 ### 교육
-- 학사 | 국립한국교통대학교 컴퓨터소프트웨어학과 <br>
 - KDT | 자바 스프링 리액트로 완성하는 클라우드 활용 풀스택 개발<br>
 *Java, MySQL, HTML, CSS, JavaScript, Servlet & JSP, Spring, SpringBoot* <br> 
 
